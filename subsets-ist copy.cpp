@@ -1,6 +1,7 @@
 class Solution {
     private:
     void func(int index , vector<int>& nums , int sum , vector<int>&ans){
+
         if(index==nums.size()){
            
              ans.push_back(sum);

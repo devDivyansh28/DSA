@@ -30,7 +30,7 @@ public:
             end = 0;
         } 
         else {
-            // Circular increment of end
+            // Circular increment  of end
             end = (end + 1) % maxSize;
         }
             
