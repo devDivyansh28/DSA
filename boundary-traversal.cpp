@@ -24,7 +24,8 @@ public:
             if (curr->left) {
                 curr = curr->left;
             } else {
-                curr = curr->right;
+                
+curr = curr-> right;
             }
         }
     }
