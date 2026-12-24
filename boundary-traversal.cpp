@@ -18,7 +18,8 @@ public:
     void addLeftBoundary(TreeNode* root, vector<int>& res) {
         TreeNode* curr = root->left;
         while (curr) {
-            if (!isLeaf(curr)) {
+            if ( !isLeaf(curr) ) {
+
                 res.push_back(curr->data);
             }
             if (curr->left) {
