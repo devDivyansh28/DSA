@@ -12,7 +12,8 @@ public:
         // Return true if node is null
         if (!root) return true;
         // Return true if node is leaf
-        if (!root->left && !root->right) return true;
+        if (!root->left && !root->right)
+ return true;
         // Compute left and right child values
         int leftVal = root->left ? root->left->val : 0;
         int rightVal = root->right ? root->right->val : 0;
