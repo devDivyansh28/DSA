@@ -15,7 +15,7 @@ public:
             l++;
         }
 
-        if(mpp.size()<=2){
+        if(mpp.size() <= 2){
             maxLen = max(maxLen , r-l+1);
         }
         r++;
