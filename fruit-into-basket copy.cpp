@@ -16,7 +16,7 @@ public:
         }
 
         if(mpp.size() <= 2){
-            maxLen = max(maxLen , r-l+1);
+            maxLen = max( maxLen  , r-l+1 );
         }
         r++;
        }
