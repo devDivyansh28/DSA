@@ -13,7 +13,7 @@ private:
     int dfsHeight(TreeNode *root) {
         // Base case: if the current node is NULL,
         // return 0 (height of an empty tree)
-        if (root == nullptr) return 0;
+        if (root == nullptr ) return 0;
  
         // Recursively calculate the height of the left subtree
         int leftHeight = dfsHeight(root->left);
