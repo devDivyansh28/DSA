@@ -11,7 +11,7 @@
  */
 class Solution {
 public:
-    bool isSymmetric(TreeNode* root) {
+    bool isSymmetric(TreeNode*  root ) {
         if (root == nullptr) {
             return true; // An empty tree is symmetric
         }
