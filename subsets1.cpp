@@ -1,7 +1,7 @@
 class Solution {
     void func(int ind , int n , vector<int>&nums , vector<int>&arr , vector<vector<int>> &ans){
         if(ind==n){
-            ans.push_back(arr);
+            ans.push_back( arr );
             return;
         }
         arr.push_back(nums[ind]);
