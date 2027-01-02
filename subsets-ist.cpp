@@ -4,7 +4,7 @@ class Solution {
         if(index==nums.size()){
            
              ans.push_back(sum);
-              return;
+             return;
         }
         sum+=nums[index];
         func(index+1,nums,sum,ans);
